@@ -1,0 +1,222 @@
+/* C:\Users\Student\.gemini\antigravity\scratch\korean-cheerleaders-taiwan\css\passionsisters.css */
+
+.sisters-section {
+    padding: 120px 5% 80px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.sisters-header {
+    margin-bottom: 4rem;
+}
+
+.sisters-header h1 {
+    font-family: var(--font-heading);
+    font-size: 3.2rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    color: var(--color-ps-yellow);
+    text-shadow: 0 4px 10px rgba(253, 208, 0, 0.15);
+}
+
+.sisters-header p {
+    color: var(--text-gray);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Card Deck Grid */
+.cards-deck {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+/* 3D Card Container */
+.card-container {
+    width: 340px;
+    height: 480px;
+    perspective: 1200px; /* Essential for 3D depth */
+    cursor: pointer;
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Add active class triggered by JS click */
+.card-container.active .card-inner {
+    transform: rotateY(180deg);
+}
+
+/* Card Faces */
+.card-face {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 24px;
+    backface-visibility: hidden; /* Hide the face when turned away */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2.5rem;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    border: 1px solid var(--glass-border);
+}
+
+/* Front Face Styling */
+.card-front {
+    background: linear-gradient(135deg, var(--color-ps-navy) 40%, #001530 100%);
+    z-index: 2;
+}
+
+.card-front::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 120px;
+    height: 120px;
+    background: radial-gradient(circle, rgba(253, 208, 0, 0.15) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+/* Back Face Styling */
+.card-back {
+    background: #ffffff;
+    color: #1c1c1e;
+    transform: rotateY(180deg); /* Pre-rotate back face so it aligns correctly */
+    z-index: 1;
+}
+
+.card-back::after {
+    content: '';
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    right: 15px;
+    bottom: 15px;
+    border: 1px solid rgba(0, 34, 68, 0.08);
+    border-radius: 16px;
+    pointer-events: none;
+}
+
+/* Front Card Content */
+.card-badge {
+    align-self: flex-start;
+    padding: 0.4rem 1rem;
+    background: rgba(253, 208, 0, 0.1);
+    border: 1px solid var(--color-ps-yellow);
+    color: var(--color-ps-yellow);
+    border-radius: 30px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.card-graphic-area {
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-graphic-svg {
+    width: 100px;
+    height: 100px;
+    filter: drop-shadow(0 0 15px rgba(253, 208, 0, 0.3));
+}
+
+.card-front-title h2 {
+    font-family: var(--font-heading);
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 0.3rem;
+}
+
+.card-front-title p {
+    font-size: 0.95rem;
+    color: var(--text-gray);
+    letter-spacing: 1px;
+}
+
+.card-flip-prompt {
+    font-size: 0.8rem;
+    color: var(--color-ps-yellow);
+    margin-top: 1rem;
+    font-weight: 600;
+}
+
+/* Back Card Content */
+.card-back h3 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--color-ps-navy);
+    border-bottom: 2px solid var(--color-ps-yellow);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.2rem;
+}
+
+.card-intro-p {
+    font-size: 0.9rem;
+    color: #48484a;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    text-align: justify;
+}
+
+.detail-table {
+    width: 100%;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.6rem 0;
+    border-bottom: 1px dashed #e5e5ea;
+    font-size: 0.85rem;
+}
+
+.detail-label {
+    color: #8e8e93;
+    font-weight: 500;
+}
+
+.detail-value {
+    font-weight: 600;
+    color: var(--color-ps-navy);
+}
+
+.card-back-footer {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #8e8e93;
+    font-weight: 600;
+    margin-top: 1.2rem;
+}
+
+/* Responsive CSS */
+@media (max-width: 768px) {
+    .cards-deck {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+    
+    .card-container {
+        width: 300px;
+        height: 440px;
+    }
+}

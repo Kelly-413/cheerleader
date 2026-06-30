@@ -1,0 +1,224 @@
+/* C:\Users\Student\.gemini\antigravity\scratch\korean-cheerleaders-taiwan\css\dragons_uni.css */
+
+.timeline-section {
+    padding: 120px 5% 80px 5%;
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.timeline-header {
+    text-align: center;
+    margin-bottom: 5rem;
+}
+
+.timeline-header h1 {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #e60012, #ff7900);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.timeline-header p {
+    color: var(--text-gray);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Timeline Container */
+.timeline-container {
+    position: relative;
+    width: 100%;
+}
+
+/* Center Line of Timeline */
+.timeline-container::after {
+    content: '';
+    position: absolute;
+    width: 4px;
+    background: linear-gradient(to bottom, #e60012, #ff7900, rgba(255,255,255,0.05));
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+/* Timeline Block / Row */
+.timeline-block {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 5rem;
+    position: relative;
+}
+
+/* Alternating Left and Right Alignment */
+.timeline-block:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+/* Content Panel on Left/Right */
+.timeline-panel {
+    width: 45%;
+    background: var(--bg-card-dark);
+    border: 1px solid var(--glass-border);
+    padding: 2.5rem;
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: var(--glass-shadow);
+    transition: var(--transition-smooth);
+    position: relative;
+}
+
+/* Custom Clip Path borders for asymmetry */
+.timeline-block:nth-child(odd) .timeline-panel {
+    clip-path: polygon(0% 0%, 100% 0%, 95% 100%, 0% 100%);
+    border-right: 3px solid #e60012;
+}
+
+.timeline-block:nth-child(even) .timeline-panel {
+    clip-path: polygon(5% 0%, 100% 0%, 100% 100%, 0% 100%);
+    border-left: 3px solid #ff7900;
+}
+
+.timeline-panel:hover {
+    transform: translateY(-5px) scale(1.02);
+    border-color: rgba(255,255,255,0.2);
+}
+
+/* Timeline center dot marker */
+.timeline-dot {
+    width: 20px;
+    height: 20px;
+    background: #0a0a0c;
+    border: 4px solid #e60012;
+    border-radius: 50%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    transition: var(--transition-smooth);
+}
+
+.timeline-block:nth-child(even) .timeline-dot {
+    border-color: #ff7900;
+}
+
+.timeline-block:hover .timeline-dot {
+    background: #ffffff;
+    transform: translateX(-50%) scale(1.3);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+}
+
+/* Content Inside Panel */
+.timeline-date {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #e60012;
+    margin-bottom: 0.8rem;
+    display: inline-block;
+    letter-spacing: 1px;
+}
+
+.timeline-block:nth-child(even) .timeline-date {
+    color: #ff7900;
+}
+
+.timeline-panel h3 {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.timeline-panel h4 {
+    font-size: 0.95rem;
+    color: var(--text-gray);
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+}
+
+.timeline-panel p {
+    color: var(--text-gray);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Grid layout within timeline panel for additional stats */
+.timeline-panel-stats {
+    margin-top: 1.5rem;
+    display: flex;
+    gap: 1rem;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding-top: 1.2rem;
+}
+
+.timeline-stat-item {
+    flex: 1;
+}
+
+.timeline-stat-item span {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    display: block;
+    margin-bottom: 0.2rem;
+}
+
+.timeline-stat-item p {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-white);
+}
+
+/* Circular Graphic representation in card */
+.timeline-graphic {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-bottom: 1.5rem;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.timeline-graphic svg {
+    width: 30px;
+    height: 30px;
+}
+
+/* Responsive Timeline CSS */
+@media (max-width: 768px) {
+    .timeline-container::after {
+        left: 20px;
+    }
+    
+    .timeline-block {
+        flex-direction: column !important;
+        align-items: flex-start;
+        margin-bottom: 3rem;
+    }
+    
+    .timeline-panel {
+        width: calc(100% - 40px);
+        margin-left: 40px;
+        clip-path: none !important;
+    }
+    
+    .timeline-block:nth-child(odd) .timeline-panel {
+        border-right: none;
+        border-left: 3px solid #e60012;
+    }
+    
+    .timeline-dot {
+        left: 20px;
+    }
+}

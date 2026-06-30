@@ -1,0 +1,221 @@
+/* C:\Users\Student\.gemini\antigravity\scratch\korean-cheerleaders-taiwan\css\main.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap');
+
+:root {
+    --font-primary: 'Inter', 'Noto Sans TC', sans-serif;
+    --font-heading: 'Outfit', 'Noto Sans TC', sans-serif;
+    
+    /* Theme Colors (Base Dark/Glass) */
+    --bg-dark: #0a0a0c;
+    --bg-card-dark: rgba(20, 20, 25, 0.65);
+    --text-white: #ffffff;
+    --text-gray: #a1a1aa;
+    --text-muted: #71717a;
+    
+    /* Team Brand Colors */
+    --color-wingstars: #00bf8f;       /* Mint Green */
+    --color-fubon: #002d62;           /* Navy Blue */
+    --color-fubon-accent: #d4af37;    /* Gold */
+    --color-rakuten: #800020;         /* Crimson Maroon */
+    --color-ps-yellow: #fdd000;       /* Brothers Yellow */
+    --color-ps-navy: #002244;         /* Brothers Navy */
+    
+    /* Visual Effects */
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-primary);
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--bg-dark);
+}
+::-webkit-scrollbar-thumb {
+    background: #27272a;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #3f3f46;
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+    background: var(--bg-card-dark);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+}
+
+/* Shared Header Navigation */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 5%;
+    background: rgba(10, 10, 12, 0.7);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--glass-border);
+    transition: var(--transition-smooth);
+}
+
+.navbar.scrolled {
+    padding: 0.8rem 5%;
+    background: rgba(10, 10, 12, 0.9);
+}
+
+.nav-logo {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--text-white);
+    text-decoration: none;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.nav-logo span {
+    background: linear-gradient(135deg, #ff007f, #7f00ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-item a {
+    color: var(--text-gray);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: var(--transition-smooth);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+}
+
+.nav-item a:hover,
+.nav-item.active a {
+    color: var(--text-white);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* Dynamic Active Highlights */
+.nav-item.wingstars.active a { color: var(--color-wingstars); }
+.nav-item.fubon.active a { color: var(--color-fubon-accent); }
+.nav-item.passionsisters.active a { color: var(--color-ps-yellow); }
+.nav-item.rakuten.active a { color: #ff2a3b; }
+.nav-item.dragonsuni.active a { color: #ff7900; }
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background: var(--text-white);
+    transition: var(--transition-smooth);
+}
+
+/* Footer style */
+footer {
+    padding: 3rem 5%;
+    background: #050506;
+    border-top: 1px solid var(--glass-border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.footer-info {
+    max-width: 400px;
+}
+
+.footer-logo {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-desc {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+.footer-copyright {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+/* Responsive CSS */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex;
+    }
+    
+    .nav-links {
+        position: fixed;
+        top: -100vh;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background: rgba(10, 10, 12, 0.98);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2.5rem;
+        transition: var(--transition-smooth);
+        z-index: 999;
+    }
+    
+    .nav-links.active {
+        top: 0;
+    }
+    
+    .nav-item a {
+        font-size: 1.2rem;
+    }
+    
+    footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem 5%;
+    }
+}

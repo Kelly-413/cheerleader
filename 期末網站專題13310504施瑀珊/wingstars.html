@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>台鋼 Wing Stars - 韓籍啦啦隊雙嬌</title>
+    <meta name="description" content="深入探索台鋼雄鷹 Wing Stars 的韓籍核心成員：『啦啦隊女神』安芝儇與『舞蹈天花板』朴旻曙 Mingo。雙重主打的極致舞台魅力！">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/wingstars.css">
+    <style>
+        /* Define background images relative to HTML to bypass local file protocol traversal restrictions */
+        .pane-ji-hyeon::before {
+            background-image: linear-gradient(to bottom, rgba(11, 12, 16, 0.1) 30%, rgba(11, 12, 16, 0.85) 100%), url('images/an_ji_hyeon.jpg') !important;
+        }
+        .pane-mingo::before {
+            background-image: linear-gradient(to bottom, rgba(11, 12, 16, 0.1) 30%, rgba(11, 12, 16, 0.85) 100%), url('images/mingo_park.jpg') !important;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo">
+            <span>K-CHEER</span> TAIWAN
+        </a>
+        <button class="menu-toggle" aria-label="Toggle Navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links">
+            <li class="nav-item"><a href="index.html">首頁</a></li>
+            <li class="nav-item wingstars active"><a href="wingstars.html">台鋼 Wing Stars</a></li>
+            <li class="nav-item fubon"><a href="fubon.html">富邦 Angels</a></li>
+            <li class="nav-item passionsisters"><a href="passionsisters.html">中信 Passion Sisters</a></li>
+            <li class="nav-item rakuten"><a href="rakuten.html">樂天桃猿</a></li>
+            <li class="nav-item uni"><a href="uni.html">味全龍</a></li>
+        </ul>
+    </nav>
+
+    <!-- Split Screen Layout -->
+    <div class="split-container">
+        
+        <!-- Left Side: An Ji-hyeon -->
+        <div class="split-pane pane-ji-hyeon" onclick="openDetail('jihyeon')">
+            <div class="pane-content">
+                <span class="cheer-role">啦啦隊總監 / Sweet Leader</span>
+                <h2 class="cheer-name">安芝儇</h2>
+                <p class="cheer-name-en">AN JI-HYUN</p>
+                <div class="cheer-details">
+                    <p>被譽為「啦啦隊天花板」，以甜美笑容與逆天長腿征服全台。身為 Wing Stars 的首位成員兼啦啦隊總監，負責塑造整支隊伍的舞台風格。</p>
+                    <p style="margin-top: 1rem; text-decoration: underline;">點擊查看詳細檔案 ➜</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side: Mingo -->
+        <div class="split-pane pane-mingo" onclick="openDetail('mingo')">
+            <div class="pane-content">
+                <span class="cheer-role">表演總監 / Dancing Queen</span>
+                <h2 class="cheer-name">朴旻曙</h2>
+                <p class="cheer-name-en">MINGO PARK</p>
+                <div class="cheer-details">
+                    <p>「舞蹈天花板」代表！擁有極強的節奏感與俐落的爆發性舞姿。擔任表演總監，親自設計並雕琢隊員們的每一個舞蹈細節。</p>
+                    <p style="margin-top: 1rem; text-decoration: underline;">點擊查看詳細檔案 ➜</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Detail Panel Overlay for An Ji-hyeon -->
+    <div id="detail-jihyeon" class="expand-detail-section">
+        <button class="close-detail-btn" onclick="closeDetail('jihyeon')">✕ 關閉</button>
+        <div class="detail-card">
+            <div class="detail-img-container">
+                <!-- Real Image of An Ji-hyeon replacing Silhouette SVG -->
+                <img class="detail-img" src="images/an_ji_hyeon.jpg" alt="安芝儇">
+            </div>
+            <div class="detail-info">
+                <span class="cheer-role" style="color: var(--color-wingstars);">Wing Stars 啦啦隊總監</span>
+                <h2 class="cheer-name" style="margin-bottom:0;">安芝儇 (안지현)</h2>
+                <p class="cheer-name-en">An Ji-Hyun</p>
+                <p class="cheer-desc">安芝儇在韓國曾任釜山樂天巨人等隊伍的啦啦隊，因出眾的舞蹈實力與精緻外型被封為「啦啦隊天花板」。2023年，她受台鋼雄鷹邀請跨海來台，不僅身為首位韓籍啦啦隊成員，更擔綱啦啦隊總監一職，全方位指導隊員舞蹈與舞台表情，對 Wing Stars 的成軍與培訓功不可沒。</p>
+                
+                <div class="info-grid">
+                    <div class="info-box">
+                        <span>生日</span>
+                        <p>10 月 3 日</p>
+                    </div>
+                    <div class="info-box">
+                        <span>韓國職棒經歷</span>
+                        <p>培證英雄、樂天巨人、SSG登陸者</p>
+                    </div>
+                    <div class="info-box">
+                        <span>專長特點</span>
+                        <p>甜美活力應援、舞台領導力</p>
+                    </div>
+                    <div class="info-box">
+                        <span>定居台灣契機</span>
+                        <p>喜愛台灣溫暖的人情味與美食</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Detail Panel Overlay for Mingo -->
+    <div id="detail-mingo" class="expand-detail-section">
+        <button class="close-detail-btn" onclick="closeDetail('mingo')">✕ 關閉</button>
+        <div class="detail-card">
+            <div class="detail-img-container">
+                <!-- Real Image of Mingo Park replacing Silhouette SVG -->
+                <img class="detail-img" src="images/mingo_park.jpg" alt="朴旻曙">
+            </div>
+            <div class="detail-info">
+                <span class="cheer-role" style="color: #007aff;">Wing Stars 表演總監</span>
+                <h2 class="cheer-name" style="margin-bottom:0;">朴旻曙 (박민서)</h2>
+                <p class="cheer-name-en">Mingo Park</p>
+                <p class="cheer-desc">朴旻曙以「Mingo」之名廣為人知，在韓國應援舞台上以極具爆發力和高超技巧的街舞、爵士舞聞名。來到台鋼 Wing Stars 後，她擔任表演總監，用極度精準、整齊的「韓式舞步標準」來雕琢排練，協助成員提升整體的舞蹈展現力，舞台上極富帥氣又迷人的眼神魅力。</p>
+                
+                <div class="info-grid">
+                    <div class="info-box">
+                        <span>生日</span>
+                        <p>12 月 28 日</p>
+                    </div>
+                    <div class="info-box">
+                        <span>韓國職棒經歷</span>
+                        <p>培證英雄</p>
+                    </div>
+                    <div class="info-box">
+                        <span>專長特點</span>
+                        <p>強力街舞、齊舞走位編排</p>
+                    </div>
+                    <div class="info-box">
+                        <span>對台灣的印象</span>
+                        <p>驚嘆於球場球迷的熱情呼喊</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script to handle split detail overlays -->
+    <script>
+        function openDetail(id) {
+            document.getElementById('detail-' + id).classList.add('active');
+        }
+        function closeDetail(id) {
+            event.stopPropagation(); // Prevent re-triggering parent click
+            document.getElementById('detail-' + id).classList.remove('active');
+        }
+    </script>
+    <script src="js/main.js"></script>
+</body>
+</html>

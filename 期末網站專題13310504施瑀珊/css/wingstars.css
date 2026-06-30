@@ -1,0 +1,274 @@
+/* C:\Users\Student\.gemini\antigravity\scratch\korean-cheerleaders-taiwan\css\wingstars.css */
+
+.split-container {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    min-height: 600px;
+    overflow: hidden;
+    background: #000;
+    padding-top: 60px; /* Offset for sticky nav */
+}
+
+.split-pane {
+    position: relative;
+    flex: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 4rem 5%;
+    transition: var(--transition-smooth);
+    overflow: hidden;
+    cursor: pointer;
+    text-decoration: none;
+    color: var(--text-white);
+}
+
+/* Background Gradients and Effects */
+.split-pane::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    transition: var(--transition-smooth);
+}
+
+/* An Ji-hyeon side (Left) */
+.pane-ji-hyeon {
+    background: radial-gradient(circle at center, rgba(0, 191, 143, 0.15) 0%, transparent 70%), #0a0a0c;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.pane-ji-hyeon::before {
+    background: linear-gradient(180deg, transparent 40%, rgba(0, 191, 143, 0.4) 100%);
+    opacity: 0.7;
+}
+
+/* Mingo side (Right) */
+.pane-mingo {
+    background: radial-gradient(circle at center, rgba(0, 122, 255, 0.15) 0%, transparent 70%), #0a0a0c;
+}
+
+.pane-mingo::before {
+    background: linear-gradient(180deg, transparent 40%, rgba(0, 122, 255, 0.4) 100%);
+    opacity: 0.7;
+}
+
+/* Hover Expanding Effect */
+.split-container:hover .split-pane {
+    flex: 0.6;
+    filter: brightness(0.6) grayscale(20%);
+}
+
+.split-container .split-pane:hover {
+    flex: 1.4;
+    filter: brightness(1) grayscale(0%);
+}
+
+.split-container .split-pane:hover::before {
+    opacity: 0.9;
+}
+
+/* Content styling inside Split Screen */
+.pane-content {
+    position: relative;
+    z-index: 2;
+    max-width: 500px;
+    transform: translateY(30px);
+    transition: var(--transition-smooth);
+}
+
+.split-pane:hover .pane-content {
+    transform: translateY(0);
+}
+
+.cheer-role {
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 0.8rem;
+}
+
+.pane-ji-hyeon .cheer-role { color: var(--color-wingstars); }
+.pane-mingo .cheer-role { color: #007aff; }
+
+.cheer-name {
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+}
+
+.cheer-name-en {
+    font-size: 1.1rem;
+    color: var(--text-gray);
+    letter-spacing: 2px;
+    margin-bottom: 1.5rem;
+}
+
+.cheer-details {
+    font-size: 0.95rem;
+    color: var(--text-gray);
+    line-height: 1.6;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1) 0.1s;
+}
+
+.split-pane:hover .cheer-details {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Custom interactive expand section for detail display on click */
+.expand-detail-section {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 60px);
+    background: rgba(10, 10, 12, 0.98);
+    z-index: 200;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 10%;
+    opacity: 0;
+    pointer-events: none;
+    transition: var(--transition-smooth);
+}
+
+.expand-detail-section.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.detail-card {
+    display: flex;
+    gap: 4rem;
+    max-width: 1100px;
+    align-items: center;
+    transform: scale(0.95);
+    transition: var(--transition-smooth);
+}
+
+.expand-detail-section.active .detail-card {
+    transform: scale(1);
+}
+
+.detail-img-container {
+    flex: 1;
+    aspect-ratio: 4/5;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid var(--glass-border);
+    max-width: 400px;
+}
+
+.detail-img-container::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, transparent 30%, rgba(10,10,12,0.8));
+}
+
+/* Generate beautiful SVG silhouettes to stand in place of image profiles in a premium way */
+.silhouette-svg {
+    width: 100%;
+    height: 100%;
+    background: #18181b;
+}
+
+.detail-info {
+    flex: 1.2;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.close-detail-btn {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--glass-border);
+    color: var(--text-white);
+    padding: 0.8rem 1.5rem;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: var(--transition-smooth);
+}
+
+.close-detail-btn:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+/* Info Grid */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 20px;
+    margin-top: 1rem;
+}
+
+.info-box {
+    background: rgba(255,255,255,0.03);
+    padding: 1.2rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.info-box span {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+.info-box p {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* Responsive CSS */
+@media (max-width: 900px) {
+    .split-container {
+        flex-direction: column;
+    }
+    
+    .split-container:hover .split-pane {
+        flex: 0.6;
+    }
+
+    .split-container .split-pane:hover {
+        flex: 1.4;
+    }
+    
+    .cheer-name {
+        font-size: 2.5rem;
+    }
+    
+    .detail-card {
+        flex-direction: column;
+        gap: 2rem;
+        overflow-y: auto;
+        max-height: 80vh;
+        padding-right: 10px;
+    }
+    
+    .detail-img-container {
+        max-width: 250px;
+    }
+}

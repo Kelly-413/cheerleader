@@ -1,0 +1,264 @@
+/* C:\Users\Student\.gemini\antigravity\scratch\korean-cheerleaders-taiwan\css\fubon.css */
+
+.fubon-body {
+    background-color: #f7f6f2; /* Cream background for magazine aesthetic */
+    color: #1c1c1e;
+}
+
+/* Magazine Container */
+.magazine-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 120px 5% 50px 5%;
+}
+
+/* Header Section */
+.mag-header {
+    text-align: center;
+    border-bottom: 2px double #1c1c1e;
+    padding-bottom: 2rem;
+    margin-bottom: 4rem;
+}
+
+.mag-issue {
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #8c763e; /* Gold accent */
+    margin-bottom: 0.5rem;
+}
+
+.mag-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 1.1;
+    color: var(--color-fubon);
+    letter-spacing: -1px;
+}
+
+.mag-meta {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #636366;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Asymmetric Columns / Grid Layout */
+.editorial-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    grid-gap: 4rem;
+    align-items: start;
+    margin-bottom: 5rem;
+}
+
+.editorial-left {
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+}
+
+/* Magazine Article Card styling */
+.mag-card {
+    background: #ffffff;
+    border: 1px solid rgba(0,0,0,0.06);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    padding: 2.5rem;
+    border-radius: 4px;
+    position: relative;
+}
+
+/* Floating gold border effect */
+.mag-card::after {
+    content: '';
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    pointer-events: none;
+    border-radius: 2px;
+}
+
+.mag-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px solid #e5e5ea;
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.mag-number {
+    font-family: var(--font-heading);
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--color-fubon-accent);
+}
+
+.mag-card-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--color-fubon);
+}
+
+.mag-card-subtitle {
+    font-size: 0.9rem;
+    color: #8e8e93;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.mag-quote {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.3rem;
+    font-style: italic;
+    color: #48484a;
+    border-left: 3px solid var(--color-fubon-accent);
+    padding-left: 1.5rem;
+    margin: 1.5rem 0;
+    line-height: 1.5;
+}
+
+.mag-content {
+    font-size: 1rem;
+    color: #3a3a3c;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* Offset Overlapping Sidebar Graphic */
+.editorial-right {
+    position: sticky;
+    top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.overlapping-photo-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3/4;
+    background: #e5e5ea;
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px solid rgba(0,0,0,0.1);
+}
+
+/* Inner graphic overlay */
+.editorial-svg {
+    width: 100%;
+    height: 100%;
+    background: #002d62;
+}
+
+.editorial-caption {
+    font-size: 0.85rem;
+    color: #636366;
+    font-style: italic;
+    margin-top: 0.8rem;
+    line-height: 1.4;
+    text-align: center;
+}
+
+/* Tabbed details interaction styling */
+.interaction-block {
+    background: #ffffff;
+    padding: 2.5rem;
+    border: 1px solid rgba(0,0,0,0.06);
+    border-radius: 4px;
+}
+
+.interaction-block h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+    color: var(--color-fubon);
+    border-bottom: 1px solid #1c1c1e;
+    padding-bottom: 0.5rem;
+}
+
+.tab-buttons {
+    display: flex;
+    gap: 0.8rem;
+    margin-bottom: 1.5rem;
+}
+
+.tab-btn {
+    flex: 1;
+    background: #f2f2f7;
+    border: 1px solid #e5e5ea;
+    padding: 0.8rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition-smooth);
+    border-radius: 4px;
+}
+
+.tab-btn.active, .tab-btn:hover {
+    background: var(--color-fubon);
+    color: #ffffff;
+    border-color: var(--color-fubon);
+}
+
+.tab-panel {
+    display: none;
+    animation: fadeIn 0.5s ease;
+}
+
+.tab-panel.active {
+    display: block;
+}
+
+.tab-stat-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.8rem 0;
+    border-bottom: 1px dashed #e5e5ea;
+    font-size: 0.95rem;
+}
+
+.tab-stat-label {
+    color: #8e8e93;
+    font-weight: 500;
+}
+
+.tab-stat-value {
+    font-weight: 600;
+    color: #1c1c1e;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive CSS */
+@media (max-width: 900px) {
+    .editorial-grid {
+        grid-template-columns: 1fr;
+        grid-gap: 3rem;
+    }
+    
+    .editorial-right {
+        position: static;
+        order: -1; /* Place image at the top on small screens */
+    }
+    
+    .mag-title {
+        font-size: 2.8rem;
+    }
+}

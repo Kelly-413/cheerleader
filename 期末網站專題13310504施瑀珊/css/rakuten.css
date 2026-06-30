@@ -1,0 +1,199 @@
+/* C:\Users\Student\.gemini\antigravity\scratch\korean-cheerleaders-taiwan\css\rakuten.css */
+
+.rakuten-body {
+    background-color: #0c0a0b;
+    background-image: radial-gradient(circle at top right, rgba(128, 0, 32, 0.15), transparent 50%),
+                      radial-gradient(circle at bottom left, rgba(0, 0, 0, 0.8), #0c0a0b);
+}
+
+.rakuten-section {
+    padding: 120px 5% 80px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.rakuten-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.rakuten-header h1 {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    color: #e60012;
+    text-shadow: 0 4px 15px rgba(230, 0, 18, 0.2);
+}
+
+.rakuten-header p {
+    color: var(--text-gray);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Horizontal Slider Container */
+.slider-container {
+    position: relative;
+    width: 100%;
+    margin-top: 2rem;
+}
+
+.slider-track {
+    display: flex;
+    gap: 2rem;
+    overflow-x: auto;
+    padding: 2rem 1rem;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+    scroll-behavior: smooth;
+}
+
+/* Scrollbar Customization for Slider Track */
+.slider-track::-webkit-scrollbar {
+    height: 10px;
+}
+
+.slider-track::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 10px;
+}
+
+.slider-track::-webkit-scrollbar-thumb {
+    background: rgba(230, 0, 18, 0.3);
+    border-radius: 10px;
+}
+
+.slider-track::-webkit-scrollbar-thumb:hover {
+    background: rgba(230, 0, 18, 0.6);
+}
+
+/* Card Styling in Slider */
+.slider-card {
+    flex: 0 0 340px;
+    background: rgba(20, 15, 16, 0.7);
+    border: 1px solid rgba(230, 0, 18, 0.15);
+    border-radius: 24px;
+    padding: 2.5rem;
+    scroll-snap-align: start;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    transition: var(--transition-smooth);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 480px;
+    backdrop-filter: blur(10px);
+}
+
+.slider-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    border-color: rgba(230, 0, 18, 0.5);
+    box-shadow: 0 20px 40px rgba(230, 0, 18, 0.15);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.team-badge {
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #e60012;
+    background: rgba(230, 0, 18, 0.08);
+    padding: 0.4rem 1rem;
+    border-radius: 30px;
+    border: 1px solid rgba(230, 0, 18, 0.2);
+}
+
+.card-avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(230, 0, 18, 0.2), transparent);
+    border: 1px solid rgba(230, 0, 18, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.card-avatar svg {
+    width: 45px;
+    height: 45px;
+}
+
+.card-info h2 {
+    font-family: var(--font-heading);
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 0.2rem;
+    color: var(--text-white);
+}
+
+.card-info h3 {
+    font-size: 0.95rem;
+    color: var(--text-gray);
+    letter-spacing: 1px;
+    margin-bottom: 1.2rem;
+    font-weight: 500;
+}
+
+.card-desc {
+    color: var(--text-gray);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    text-align: justify;
+}
+
+.card-stats {
+    border-top: 1px dashed rgba(255,255,255,0.08);
+    padding-top: 1.2rem;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+}
+
+.stat-label {
+    color: var(--text-muted);
+}
+
+.stat-val {
+    font-weight: 600;
+    color: var(--text-white);
+}
+
+/* Slider Controls Indicators */
+.slider-hints {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    align-items: center;
+}
+
+.slider-hints span {
+    animation: pulse 2rem infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 0.6; }
+    50% { opacity: 1; }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .slider-card {
+        flex: 0 0 290px;
+        height: 440px;
+        padding: 1.8rem;
+    }
+}

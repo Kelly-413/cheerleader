@@ -1,0 +1,171 @@
+<!-- C:\Users\Student\.gemini\antigravity\scratch\korean-cheerleaders-taiwan\passionsisters.html -->
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中信 Passion Sisters - 韓籍超人氣甜心與隊長</title>
+    <meta name="description" content="近距離感受中信兄弟 Passion Sisters 韓籍人氣成員『甜心女神』邊荷律與『應援隊長』李丹妃的超強活力！3D立體翻頁卡片帶您解鎖她們的舞台秘密。">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/passionsisters.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo">
+            <span>K-CHEER</span> TAIWAN
+        </a>
+        <button class="menu-toggle" aria-label="Toggle Navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links">
+            <li class="nav-item"><a href="index.html">首頁</a></li>
+            <li class="nav-item wingstars"><a href="wingstars.html">台鋼 Wing Stars</a></li>
+            <li class="nav-item fubon"><a href="fubon.html">富邦 Angels</a></li>
+            <li class="nav-item passionsisters active"><a href="passionsisters.html">中信 Passion Sisters</a></li>
+            <li class="nav-item rakuten"><a href="rakuten.html">樂天桃猿</a></li>
+            <li class="nav-item uni"><a href="uni.html">味全龍</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sisters Card Deck Section -->
+    <main class="sisters-section">
+        
+        <header class="sisters-header">
+            <h1>中信 Passion Sisters</h1>
+            <p>點擊下方卡片，以 3D 翻轉視角深入探索應援甜心邊荷律與氣場大姐頭李丹妃的球場魅力。</p>
+        </header>
+
+        <div class="cards-deck">
+            
+            <!-- Card 1: Pyun Ha-yul -->
+            <div class="card-container" onclick="toggleFlip(this)">
+                <div class="card-inner">
+                    
+                    <!-- Front Face -->
+                    <div class="card-face card-front">
+                        <span class="card-badge">啦啦隊甜心</span>
+                        <div class="card-graphic-area">
+                            <!-- Custom SVG graphic for Pyun Ha-yul - Star/Crown icon -->
+                            <svg class="card-graphic-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="var(--color-ps-yellow)" stroke-width="2" stroke-dasharray="5,5" />
+                                <polygon points="50,22 58,38 76,41 63,54 66,72 50,64 34,72 37,54 24,41 42,38" fill="var(--color-ps-yellow)" />
+                            </svg>
+                        </div>
+                        <div class="card-front-title">
+                            <h2>邊荷律</h2>
+                            <p>PYUN HA-YUL (변하율)</p>
+                            <p class="card-flip-prompt">點擊卡片翻面 ➜</p>
+                        </div>
+                    </div>
+
+                    <!-- Back Face -->
+                    <div class="card-face card-back">
+                        <h3>邊荷律 Profile</h3>
+                        <p class="card-intro-p">
+                            邊荷律在韓國效應極高，其跳舞影片在 YouTube 突破數百萬播放。她以無比可愛的搞怪表情、標誌性的「嘟嘴笑」與強烈的舞台親和力聞名。2024 年正式加入 Passion Sisters，憑藉活力四射的「吐舌舞蹈」與萌度破表的身段，瞬間爆紅成為看台寵兒。
+                        </p>
+                        <div class="detail-table">
+                            <div class="detail-row">
+                                <span class="detail-label">生日</span>
+                                <span class="detail-value">3 月 4 日</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">韓國經歷</span>
+                                <span class="detail-value">起亞虎、培證英雄</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">舞蹈風格</span>
+                                <span class="detail-value">萌感手勢舞、高人氣表情管理</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">台灣吸睛事件</span>
+                                <span class="detail-value">可愛嘟嘴短影片點閱破百萬</span>
+                            </div>
+                        </div>
+                        <div class="card-back-footer">
+                            <span>點擊卡片收起 ✕</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Card 2: Lee Dan-bi -->
+            <div class="card-container" onclick="toggleFlip(this)">
+                <div class="card-inner">
+                    
+                    <!-- Front Face -->
+                    <div class="card-face card-front">
+                        <span class="card-badge" style="border-color: #ffffff; color: #ffffff;">氣場大姐頭</span>
+                        <div class="card-graphic-area">
+                            <!-- Custom SVG graphic for Lee Dan-bi - Shield/Thunder icon -->
+                            <svg class="card-graphic-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="40" fill="none" stroke="#ffffff" stroke-width="2" />
+                                <path d="M50,25 L65,40 L55,40 L60,65 L40,50 L48,50 Z" fill="#ffffff" />
+                            </svg>
+                        </div>
+                        <div class="card-front-title">
+                            <h2>李丹妃</h2>
+                            <p>LEE DAN-BI (이단비)</p>
+                            <p class="card-flip-prompt">點擊卡片翻面 ➜</p>
+                        </div>
+                    </div>
+
+                    <!-- Back Face -->
+                    <div class="card-face card-back">
+                        <h3>李丹妃 Profile</h3>
+                        <p class="card-intro-p">
+                            李丹妃在韓國曾擔任多支職業球隊的啦啦隊長，擁有豐富的現場控場與指揮經歷。她以一頭標誌性的「蓬鬆金髮」與熱情奔放的甩髮舞姿在看台上極具辨識度。來到台灣後，她與邊荷律搭檔，發揮「大姐頭」的熱烈氣場，引領全場球迷呼喊兄弟隊口號，為看台帶來熱血澎湃的氛圍。
+                        </p>
+                        <div class="detail-table">
+                            <div class="detail-row">
+                                <span class="detail-label">生日</span>
+                                <span class="detail-value">3 月 8 日</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">韓國經歷</span>
+                                <span class="detail-value">樂天巨人、NC恐龍</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">舞蹈風格</span>
+                                <span class="detail-value">強力金髮搖擺、大氣節奏應援</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">台灣吸睛事件</span>
+                                <span class="detail-value">遭水柱猛擊 炸SSR身材</span>
+                            </div>
+                        </div>
+                        <div class="card-back-footer">
+                            <span>點擊卡片收起 ✕</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-info">
+            <div class="footer-logo"><span>K-CHEER</span> TAIWAN</div>
+            <p class="footer-desc">全面解析台灣運動史上的韓籍啦啦隊熱潮，探索球場看台上的韓流美學與應援魅力。</p>
+        </div>
+        <p class="footer-copyright">&copy; 2026 K-Cheer Taiwan. All rights reserved.</p>
+    </footer>
+
+    <!-- Interactive script to toggle card flip class -->
+    <script>
+        function toggleFlip(card) {
+            card.classList.toggle('active');
+        }
+    </script>
+    <script src="js/main.js"></script>
+</body>
+</html>
